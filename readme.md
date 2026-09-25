@@ -1,12 +1,5 @@
 # RoboDog (8 Servos Quadruped)
 
-## final build
-
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/7c3f4d1d-1f6a-4c6b-b71b-ec852803d1a1" />
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/b690c8ef-2357-4d55-8ac9-4cc27ae2a850" />
-
-
-
 ## Motivation
 
 The goal of this project is to design and build a low-cost quadruped robot using commonly available components and 3D-printed parts. The robot serves as an engineering project focused on mechanical design, embedded systems, CAD modeling, and robotics.
